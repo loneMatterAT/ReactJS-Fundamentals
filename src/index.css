@@ -147,6 +147,18 @@ button:focus-visible {
   cursor: pointer;
 }
 
+/* 04 - React Props CSS  */
+.student {
+  font-family: Arial, sans-serif;
+  font-size: 2em;
+  padding: 10px;
+  border: 1px solid hsla(0, 0%, 50%, 0.8);
+  margin-bottom: 10px;
+}
+
+.student p {
+  margin: 0;
+}
 
 
 

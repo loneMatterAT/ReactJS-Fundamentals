@@ -9,7 +9,10 @@
 // import Card from '../02 - React Card Component/Card.jsx'
 
 // 03 - React CSS Styling Components
-import Button from '../03 - React CSS Styling Components/Button/Button.jsx'
+// import Button from '../03 - React CSS Styling Components/Button/Button.jsx'
+
+// 04 - React Props
+import Student from '../04 - React Props/Student.jsx'
 
 
 
@@ -37,7 +40,37 @@ function App() {
         2. MODULES = Avoids naming conflict, the style is unique/hash, its convenient if each components have a unique styles and individual component, but it doesn't require additional setup and global style aren't apply easily
         3. INLINE = Convenient, easy to understand, prevents global style conflict, great for minimal styling such as subscribe button, but less increasingly maintainable in large applications, it reduce readability of components when many styles, like responsive style webpage
       */}
-      <Button/>
+      {/* <Button/> */}
+
+      {/* 04 - ReactJS Props */}
+      {/* 
+        props = read-only properties that are shared between components.
+                A parent component can send data to a child component.
+                ex. <Component key=value /> eg. <Student name="Mike"/>
+                Note: Numerical values use {} for value
+      */}
+      <Student name="John" age={21} isStudent={true}/>
+      <Student name="Rain" age={20} isStudent={true}/>
+      <Student name="Ethan" age={35} isStudent={false}/>
+      <Student name="Aimer" age={32} isStudent={true}/>
+
+      {/* Empty student component */}
+      <Student />
+
+      {/* 
+        propTypes = a mechanism that ensures that the passed value
+                    is of the correct datatype
+                    ex. PropTypes.number
+                    Note: PropTypes is good for debugging
+      */}
+
+      {/* 
+        defaultTypes = default values for props in case they are not
+                       passed from the parent component
+                       ex. name: "Guest"
+                       Note: PropTypes is good for debugging
+      */}
+
 
 
 
