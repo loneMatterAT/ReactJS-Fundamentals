@@ -12,7 +12,10 @@
 // import Button from '../03 - React CSS Styling Components/Button/Button.jsx'
 
 // 04 - React Props
-import Student from '../04 - React Props/Student.jsx'
+// import Student from '../04 - React Props/Student.jsx'
+
+// 05 - React Conditional Rendering
+import UserGreeting from '../05 - React Conditional Rendering/UserGreeting.jsx'
 
 
 
@@ -49,13 +52,13 @@ function App() {
                 ex. <Component key=value /> eg. <Student name="Mike"/>
                 Note: Numerical values use {} for value
       */}
-      <Student name="John" age={21} isStudent={true}/>
+      {/* <Student name="John" age={21} isStudent={true}/>
       <Student name="Rain" age={20} isStudent={true}/>
       <Student name="Ethan" age={35} isStudent={false}/>
-      <Student name="Aimer" age={32} isStudent={true}/>
+      <Student name="Aimer" age={32} isStudent={true}/> */}
 
       {/* Empty student component */}
-      <Student />
+      {/* <Student /> */}
 
       {/* 
         propTypes = a mechanism that ensures that the passed value
@@ -71,11 +74,15 @@ function App() {
                        Note: PropTypes is good for debugging
       */}
 
-
-
-
-
-    </>
+      {/* 05 - ReactJS Conditional Rendering */}
+      {/* 
+        defaultTypes = allows you to control what gets rendered
+                       in your application based on certain conditions
+                       (show, hide, or change components)
+      */}
+      {/* Two key value pairs: key=value  ex. isLogged={true} username="John" */}
+      <UserGreeting isLoggedIn={true} username="John"/> 
+      </>
     
 
   );
