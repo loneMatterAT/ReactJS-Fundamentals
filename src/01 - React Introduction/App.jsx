@@ -15,14 +15,14 @@
 // import Student from '../04 - React Props/Student.jsx'
 
 // 05 - React Conditional Rendering
-import UserGreeting from '../05 - React Conditional Rendering/UserGreeting.jsx'
+// import UserGreeting from '../05 - React Conditional Rendering/UserGreeting.jsx'
 
-
+// 06 - React Rendering List
+import List from '../06 - React Rendering List/List.jsx'
 
 
 function App() {
-
-  return(
+  // return(
     <> {/* <> Fragment to store multiple elements */}
      {/* 01 - ReactJS Introduction */}
       {/* <Header></Header> calling header.jsx contents */}
@@ -81,11 +81,36 @@ function App() {
                        (show, hide, or change components)
       */}
       {/* Two key value pairs: key=value  ex. isLogged={true} username="John" */}
-      <UserGreeting isLoggedIn={true} username="John"/> 
+      {/* <UserGreeting isLoggedIn={true} username="John"/>  */}
       </>
-    
+  // );
 
-  );
+      {/* 06 - ReactJS Conditional Rendering */}
+      {/* Make the animals data reusable using props */}
+
+      // First reusable list
+      const animals = [{id: 1, name: "Lion", class: "Carnivores", weight: 150},
+                          {id: 2, name: "Eagle", class: "Carnivores", weight: 6},
+                          {id: 3, name: "Cheetah", class: "Carnivores", weight: 65},
+                          {id: 4, name: "Elephant", class: "Herbivores", weight: 4000},
+                          {id: 5, name: "Dolphin", class: "Carnivores", weight: 40}];    
+
+      // Second reusable list
+      const humans = [{id: 6, name: "Bane", class: "American", weight: 70},
+                          {id: 7, name: "Liam", class: "Chinese", weight: 58},
+                          {id: 8, name: "Cassandra", class: "Japanese", weight: 50},
+                          {id: 9, name: "Simon", class: "German", weight: 65},
+                          {id: 10, name: "Amanda", class: "Filipino", weight: 62}];    
+
+      // Empty list could not been rendered or show empty of this component
+      // Second reusable list
+      // const human = [];    
+
+      return( <>
+                {/* Using short-hand/short circuting ternary operator for less code using && for always true the needed condition, instead of using ? and : for conditions*/}
+                {animals.length > 0 && <List items={animals} category="Reusable Animals"/>}
+                {humans.length > 0 && <List items={humans} category="Reusable Humans"/>}
+      </>);
 }
 
 export default App
