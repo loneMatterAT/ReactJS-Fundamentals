@@ -18,7 +18,11 @@
 // import UserGreeting from '../05 - React Conditional Rendering/UserGreeting.jsx'
 
 // 06 - React Rendering List
-import List from '../06 - React Rendering List/List.jsx'
+// import List from '../06 - React Rendering List/List.jsx'
+
+// 07 - React Click Event
+import Button from '../07 - React Click Event/Button.jsx'
+import ProfilePicture from '../07 - React Click Event/ProfilePicture.jsx'
 
 
 function App() {
@@ -89,28 +93,41 @@ function App() {
       {/* Make the animals data reusable using props */}
 
       // First reusable list
-      const animals = [{id: 1, name: "Lion", class: "Carnivores", weight: 150},
-                          {id: 2, name: "Eagle", class: "Carnivores", weight: 6},
-                          {id: 3, name: "Cheetah", class: "Carnivores", weight: 65},
-                          {id: 4, name: "Elephant", class: "Herbivores", weight: 4000},
-                          {id: 5, name: "Dolphin", class: "Carnivores", weight: 40}];    
+      // const animals = [{id: 1, name: "Lion", class: "Carnivores", weight: 150},
+      //                     {id: 2, name: "Eagle", class: "Carnivores", weight: 6},
+      //                     {id: 3, name: "Cheetah", class: "Carnivores", weight: 65},
+      //                     {id: 4, name: "Elephant", class: "Herbivores", weight: 4000},
+      //                     {id: 5, name: "Dolphin", class: "Carnivores", weight: 40}];    
 
-      // Second reusable list
-      const humans = [{id: 6, name: "Bane", class: "American", weight: 70},
-                          {id: 7, name: "Liam", class: "Chinese", weight: 58},
-                          {id: 8, name: "Cassandra", class: "Japanese", weight: 50},
-                          {id: 9, name: "Simon", class: "German", weight: 65},
-                          {id: 10, name: "Amanda", class: "Filipino", weight: 62}];    
+      // // Second reusable list
+      // const humans = [{id: 6, name: "Bane", class: "American", weight: 70},
+      //                     {id: 7, name: "Liam", class: "Chinese", weight: 58},
+      //                     {id: 8, name: "Cassandra", class: "Japanese", weight: 50},
+      //                     {id: 9, name: "Simon", class: "German", weight: 65},
+      //                     {id: 10, name: "Amanda", class: "Filipino", weight: 62}];    
 
       // Empty list could not been rendered or show empty of this component
       // Second reusable list
       // const human = [];    
 
-      return( <>
-                {/* Using short-hand/short circuting ternary operator for less code using && for always true the needed condition, instead of using ? and : for conditions*/}
-                {animals.length > 0 && <List items={animals} category="Reusable Animals"/>}
-                {humans.length > 0 && <List items={humans} category="Reusable Humans"/>}
-      </>);
+      // return( <>
+      //           {/* Using short-hand/short circuting ternary operator for less code using && for always true the needed condition, instead of using ? and : for conditions*/}
+      //           {animals.length > 0 && <List items={animals} category="Reusable Animals"/>}
+      //           {humans.length > 0 && <List items={humans} category="Reusable Humans"/>}
+      // </>);
+
+      {/* 07 - ReactJS Click Event */}
+      {/* 
+        Click Event = An interaction when a user clicks on a specific element.
+        We can respond to clicks by pasing
+        a callback to the onClick event handler.
+      */}
+      return(  
+      <>
+            {/* <Button/> */}
+            <ProfilePicture/>
+      </>
+      );
 }
 
 export default App
